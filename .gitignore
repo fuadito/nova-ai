@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Speech model (large download, fetched by README step 4)
+models/
+
+# Personal data: conversation history and notes
+chat_history.json
+notes.txt
+
+# Logs
+nova.log
+*.log
+
+# Windows clutter
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# Anything containing secrets or machine-specific paths, if later added
+.env
