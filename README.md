@@ -10,8 +10,8 @@ you go, not skipped.
 ## 1. Clone the project
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/nova.git
-cd nova
+git clone https://github.com/fuadito/nova-ai
+cd nova-ai
 ```
 
 (Use whichever URL the project actually ends up at — adjust this line once
